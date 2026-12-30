@@ -73,7 +73,7 @@ gene duplication-transfer-loss (DTL) events for the MSA of homologous sequences 
 - species tree estimations from MSA of orthologous sequences accounting for incomplete lineage sorting
 (ILS), introgression or lateral gene transfer
 
-Concatenation debate (HAL 3.4 and class discussion session in late April):
+Concatenation debate (HAL 3.4):
 
 - ILS is ignored in concatenation
 - single-gene tree reconstruction: no signal for difficult nodes due to stochastic error (short internal branches)
