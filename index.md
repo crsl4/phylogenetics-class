@@ -87,7 +87,7 @@ By the end of the course, you will be able to
 {: .important-title}
 > Late submissions
 > 
-> No late submission available for project presentations. Project and reproducible script can be turned after the deadline, but before May 9th for 20% penalty.
+> No late submission available for project presentations. Project and reproducible script can be turned after the deadline, but by Friday, May 7th for 20% penalty.
 
 ### More details
 

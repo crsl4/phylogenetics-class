@@ -111,11 +111,11 @@ nav_order: 23
 
 # Final housekeeping
 
-- Project deadline: May 4th
+- Project deadline: May 3rd
   - Final project
   - Reproducible script
   - [Project guidelines](https://crsl4.github.io/phylogenetics-class/lecture-notes/project.html)
-- Presentations: Apr 28 and Apr 30
+- Presentations: Apr 27 and Apr 29
   - 6-minute presentations (very strict!)
   - Please send me your slides at 12pm (or earlier) on the day you are presenting
 - Class feedback google form (link on canvas and slack)
