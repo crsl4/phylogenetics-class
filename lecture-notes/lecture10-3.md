@@ -27,7 +27,7 @@ At the end of today's session, you will be able to
 
 # In-class discussion
 
-## Group work (20 minutes)
+**Time:** 20 minutes
 
 **Instructions:** Based on the IQ-Tree papers you read, discuss these questions in your group. These are the four things to care about in maximum likelihood: starting tree, model of evolution, data quality and convergence.
 
@@ -58,11 +58,11 @@ Create your own [cheatsheet](https://github.com/crsl4/phylogenetics-class/blob/m
 
 # Computer lab
 
-Time: 55 minutes
+**Time:** 55 minutes
 
-We will use the `primatesAA` data again. For now, we will use the alignment from MUSCLE, but it would be interesting to compare to other alignments.
+We will use the `primatesAA` data again. In class, we will use the alignment from MUSCLE, and at home, you will compare the results with the alignment from ClustalW.
 
-## Part 1: Model and tree (15 minutes)
+## Part 1: Model and tree
 
 ```shell
 iqtree3 -s primatesAA-aligned-muscle.fasta
@@ -82,7 +82,7 @@ Analysis results written to:
   Screen log file:               primatesAA-aligned-muscle.fasta.log
 ```
 
-## Part 2: Plot and root the tree in R (15 minutes)
+## Part 2: Plot and root the tree in R 
 
 We can do a quick and dirty plot in R:
 
@@ -110,8 +110,8 @@ plot(rtre)
 {: .warning}
 Common mistake in final project: forget to root the estimated trees!
 
-{: .important }
-> **Check at home:**
+{: .important-title}
+> Check at home
 > 
 > How does this tree compare to the one estimated with a different alignment? We used the alignment from MUSCLE (`primatesAA-aligned-muscle.fasta`), but we also have the alignment from ClustalW (`primatesAA-aligned.fasta`). Note that the node to root the tree can have a different number.
 
