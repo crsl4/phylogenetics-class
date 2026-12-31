@@ -79,7 +79,7 @@ tr:has(td:first-child strong) td { background-color: #dcebfa; }
 | 03/25 | Spring break
 | **03/30** | Bayesian inference (MrBayes) | Read MrBayes papers: [one](https://academic.oup.com/bioinformatics/article/17/8/754/235132), [two](https://academic.oup.com/bioinformatics/article/19/12/1572/257621). [Install MrBayes and Tracer](https://github.com/crsl4/phylogenetics-class/blob/master/exercises/install-mrbayes.md) | | [lecture12-2](https://crsl4.github.io/phylogenetics-class/lecture-notes/lecture12-2.html) | [Bayesian Inference HW](https://github.com/crsl4/phylogenetics-class/blob/master/exercises/hw-bayesian.md) (due 04/12) |
 | 03/30 | HW due: [Peer Review 4 HW](https://crsl4.github.io/phylogenetics-class/lecture-notes/round4.html#homework-revise-your-work) | | | | |
-| **04/01** | Tree Visualization | | | [lecture12-3](https://crsl4.github.io/phylogenetics-class/lecture-notes/lecture12-3.html) |  |
+| **04/01** | Tree Visualization + Q&A project | | | [lecture12-3](https://crsl4.github.io/phylogenetics-class/lecture-notes/lecture12-3.html) |  |
 | **04/06** | The coalescent  | HAL 3.1 and quiz, HAL 3.3 and quiz | You will be able to explain the coalescent model for species trees and networks | [lecture14](https://crsl4.github.io/phylogenetics-class/lecture-notes/lecture14.html) | |
 | **04/08** | The coalescent (ASTRAL) | Read [ASTRAL](https://arxiv.org/abs/1904.03826) | | [lecture14-2.md](https://crsl4.github.io/phylogenetics-class/lecture-notes/lecture14-2.html) | [Coalescent HW](https://github.com/crsl4/phylogenetics-class/blob/master/exercises/hw-coalescent.md) (due 04/22) |
 | 04/12 | HW due: [Bayesian Inference HW](https://github.com/crsl4/phylogenetics-class/blob/master/exercises/hw-bayesian.md) | | | | |
