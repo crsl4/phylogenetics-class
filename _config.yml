@@ -8,6 +8,7 @@ exclude:
    - lecture-notes/lecture2.md
    - lecture-notes/lecture4.md
    - lecture-notes/lecture6.md
+   - exercises/manuscript-template.md
 aux_links:
   "Materials on GitHub":
     - "//github.com/crsl4/phylogenetics-class"

@@ -30,29 +30,23 @@ conda install -c bioconda mafft
     - The commands you used
     - A short description of the two algorithms, their assumptions and limitations (see the [software cheatsheet](https://github.com/crsl4/phylogenetics-class/blob/master/exercises/software-cheatsheet.md))
     - Your notes from the comparison of the two alignments
-6. Start your manuscript in a Google Doc. You will use this same document for the whole semester:
-    - Write the [three paragraphs below](#start-your-manuscript)
-    - Share it as "Anyone with the link can view", so that your reviewers can read it
-    - Add the link to the `README.md` file of your repo
-7. Git add, git commit and git push
-8. Submit the link to your commit in canvas
+6. Start your manuscript:
+    - Download the [manuscript template](https://github.com/crsl4/phylogenetics-class/blob/master/exercises/manuscript-template.md) (click "Download raw file"), save it in your repo, and name it `manuscript.md`
+    - Fill in the [three parts for this homework](#start-your-manuscript). Leave the other parts for later
+    - Save your figure in a folder called `figures` in your repo, and write its name in the figure line of the template
+7. Git add, git commit and git push. Open `manuscript.md` on GitHub, and check that you can see your figure
+8. Submit the link to your commit in canvas. This commit should have your reproducible script, your manuscript and your figure
 
-**Note:** Do not put your data or your alignments on GitHub. GitHub is for your reproducible script, and the Google Doc is for your manuscript (with its figure or table).
+**Note:** Do not put your data or your alignments on GitHub.
 
 ## Start your manuscript
 
 _The Fake Journal of Real Trees_ requires every manuscript to report the quality of its alignment. Write in full sentences, as in a real paper:
 
-- **Methods: Data (1 paragraph).** Describe your dataset and where it comes from. You already have this information in your notebook
+- **Methods: Data (1 paragraph).** Describe your dataset, where it comes from, and the gene you chose and why. You already have this information in your notebook
 - **Methods: Alignment (1 paragraph).** Describe the two methods you used, with their versions, parameters and assumptions, and cite their papers. It is not enough to say "default parameters"
 - **Results: Alignment quality (1 paragraph, and 1 figure or table).** Compare your two alignments: their length, their gaps, and the regions where they disagree. Then say which alignment you will use for the rest of your project, and justify why
 
-The figure can be a screenshot of a region where the two alignments disagree. The table can be like this one:
-
-| | ClustalW | Your second method |
-| :---: | :---: | :---: |
-| Number of sequences | | |
-| Alignment length | | |
-| Percentage of gaps | | |
+The figure can be a screenshot of a region where the two alignments disagree. The template has an example of a figure and a table: you only need one of them, so delete the other one.
 
 Your manuscript will be reviewed by another student in the next round of peer review!
