@@ -75,7 +75,7 @@ Some comments:
 
 _We used X (reference) which [short description of the methodology]. We chose X because [short description of strengths]. We know that X has the following limitations [short description of weaknesses] and that it has the main following assumptions [short description of the assumptions]. The software X requires the user to input the following parameters: [parameter/user choices selected]_
 
-- No specific file format: latex, markdown, Rmarkdown, google docs, word
+- Write your paper in `manuscript.md` in your GitHub repository during the semester. At the end, submit it in canvas as a PDF called `Lastname-final-project.pdf`, with the link to your repository in the paper. Follow these [instructions to make the PDF](https://crsl4.github.io/phylogenetics-class/exercises/final-project-pdf.html)
 - [Final project guidelines](https://github.com/crsl4/phylogenetics-class/blob/master/syllabus.md#final-project-guidelines)
 
 

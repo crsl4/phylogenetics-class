@@ -2,6 +2,8 @@
 
 **Author:** your name
 
+**Reproducible script:** _link to your GitHub repository_
+
 ## Abstract
 
 _(write at the end of the semester)_

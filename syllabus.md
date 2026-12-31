@@ -103,10 +103,7 @@ Some notes:
 - There are no page restrictions on the project report
 - In the Methods section, it is not enough to write "we used X, Y, and Z". For every software/method, you should write (not with this wording necessarily) "We used X (reference) which [short description of the methodology]. We chose X because [short description of strengths]. We know that X has the following limitations [short description of weaknesses] and that it has the main following assumptions [short description of the assumptions]. The software X requires the user to input the following parameters: [parameter/user choices selected]"
     - Advice: read the software paper of the software you are citing and create a cheatsheet for yourself with the above items: description, strengths, weaknesses, assumptions, user choices
-- There is not a specific file format required, but the chosen format should allow for an easy way to evaluate and offer feedback (for both peer evaluation and instructor evaluation). In particular,
-    - markdown/Rmarkdown/latex files could be pushed to github for an easy evaluation via github comments or pull requests
-    - google documents would make it easy to share a living document and receive feedback from instructor
-    - word documents are the least sharable, but could be used if they are the student's preferred format
+- Write your paper in `manuscript.md` in your GitHub repository during the semester. At the end, submit it in canvas as a PDF called `Lastname-final-project.pdf`, with the link to your repository in the paper. Follow these [instructions to make the PDF](https://crsl4.github.io/phylogenetics-class/exercises/final-project-pdf.html)
 
 
 ### Final presentation
