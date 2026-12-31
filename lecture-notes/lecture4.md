@@ -331,7 +331,7 @@ class: left, top
 
 # Homework
 
-[Sequencing HW](https://github.com/crsl4/phylogenetics-class/tree/master/exercises/seq-hw.md)
+[Choose your data HW](https://github.com/crsl4/phylogenetics-class/tree/master/exercises/hw-seq.md)
 
 **More practice with FastQC?** If you want to practice more with FastQC before starting on your project data, you can download read files from the [Sequence Read Archive](https://www.ncbi.nlm.nih.gov/sra)
 
