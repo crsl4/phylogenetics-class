@@ -119,7 +119,7 @@ F  8  8  8  8  8
 {: .warning-title}
 > youtube
 >
-> Watch again in [YouTube video](https://youtu.be/jLQAwlODdCo).
+> Watch the complete algorithm in [YouTube video](https://youtu.be/jLQAwlODdCo).
 >
 > <iframe src="https://www.youtube.com/embed/jLQAwlODdCo" width="100%" height="400" allowfullscreen frameborder="0" referrerpolicy="strict-origin-when-cross-origin" title="YouTube video"></iframe>
 
@@ -149,7 +149,7 @@ Input: Matrix of pairwise distances
 
 ## Minimum evolution example
 
-**Homework:** Find the NJ tree for the distance matrix below.
+**Homework (not in canvas):** Find the NJ tree for the distance matrix below.
 
 ```
    A  B   C  D  E  F 
@@ -250,10 +250,10 @@ using the Fitch algorithm.
 > <iframe src="https://www.youtube.com/embed/bZdEkYyq2hQ" width="100%" height="400" allowfullscreen frameborder="0" referrerpolicy="strict-origin-when-cross-origin" title="YouTube video"></iframe>
 
 {: .highlight }
-- **Homework:** Redo the algorithm with different root positions to verify that you get the same length
+**Homework (not in canvas):** Redo the algorithm with different root positions to verify that you get the same length
 
 {: .highlight }
 **Phylogenetic inference: Maximum Parsimony (MP) tree:** Step 1) Evaluate the parsimony score of a given tree (length) with Fitch algorithm. Step 2) Search the space of trees until you find the optimum.
 
 {: .warning }
-** Some downsides:** Parsimony methods have been shown to produce inconsistent trees. Read more in [Felsenstein 1978](https://academic.oup.com/sysbio/article/27/4/401/1734959?login=true)
+**Some downsides:** Parsimony methods have been shown to produce inconsistent trees. Read more in [Felsenstein 1978](https://academic.oup.com/sysbio/article/27/4/401/1734959?login=true)
