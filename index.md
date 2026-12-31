@@ -73,11 +73,12 @@ tr:has(td:first-child strong) td { background-color: #dcebfa; }
 | 03/09 | HW due: [Peer Review 3 HW](https://crsl4.github.io/phylogenetics-class/lecture-notes/round3.html#homework-revise-your-work) | | | | |
 | **03/11** | Bayesian inference (Part 1) | HAL 1.4 and canvas quiz | You will be able to explain the main components of Bayesian inference and their effect on the inference performance | [lecture12](https://crsl4.github.io/phylogenetics-class/lecture-notes/lecture12.html) | |
 | 03/15 | HW due: [Maximum Likelihood HW](https://github.com/crsl4/phylogenetics-class/blob/master/exercises/hw-ml.md) | | | | |
-| **03/16** | Peer Review 4: Maximum Likelihood | | | | |
+| **03/16** | Peer Review 4: Maximum Likelihood | | | [round4](https://crsl4.github.io/phylogenetics-class/lecture-notes/round4.html) | [Peer Review 4 HW](https://crsl4.github.io/phylogenetics-class/lecture-notes/round4.html#homework-revise-your-work) (due 03/30) |
 | **03/18** | Bayesian inference (Part 2) | Read [Nascimento et al, 2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5624502/) and quiz | | | Read [YangRannala1997](https://pubmed.ncbi.nlm.nih.gov/9214744/) | 
 | 03/23 | Spring break
 | 03/25 | Spring break
 | **03/30** | Bayesian inference (MrBayes) | Read MrBayes papers: [one](https://academic.oup.com/bioinformatics/article/17/8/754/235132), [two](https://academic.oup.com/bioinformatics/article/19/12/1572/257621) | | [lecture12-2](https://crsl4.github.io/phylogenetics-class/lecture-notes/lecture12-2.html) | 
+| 03/30 | HW due: [Peer Review 4 HW](https://crsl4.github.io/phylogenetics-class/lecture-notes/round4.html#homework-revise-your-work) | | | | |
 | **04/01** | Tree Visualization | | | [lecture12-3](https://crsl4.github.io/phylogenetics-class/lecture-notes/lecture12-3.html) | [Bayesian Inference HW](https://github.com/crsl4/phylogenetics-class/blob/master/exercises/hw-bayesian.md) (due 04/08) |
 | **04/06** | The coalescent  | HAL 3.1 and quiz, HAL 3.3 and quiz | You will be able to explain the coalescent model for species trees and networks | [lecture14](https://crsl4.github.io/phylogenetics-class/lecture-notes/lecture14.html) | |
 | **04/08** | The coalescent (ASTRAL) | Read [ASTRAL](https://arxiv.org/abs/1904.03826) | | [lecture14-2.md](https://crsl4.github.io/phylogenetics-class/lecture-notes/lecture14-2.html) | [Coalescent HW](https://github.com/crsl4/phylogenetics-class/blob/master/exercises/hw-coalescent.md) (due 04/20) |
