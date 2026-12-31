@@ -2,6 +2,7 @@
 layout: default
 title: Alignment (MUSCLE, MAFFT)
 nav_order: 6
+nav_exclude: true
 ---
 
 # Alignment methods (MUSCLE, MAFFT)

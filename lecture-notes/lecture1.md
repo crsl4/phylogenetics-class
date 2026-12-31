@@ -113,7 +113,7 @@ The editors of **_The Fake Journal of Real Trees_** are delighted to invite you 
 
 We seek original phylogenetic analyses of any group of organisms. Our reviewers will ask not only what you did, but **why** you did it.
 
-Your manuscript will go through four rounds of peer review. Authors will present their work at our symposium on **April 27 and 29**, and final manuscripts are due **May 3**.
+Your manuscript will go through five rounds of peer review. Authors will present their work at our symposium on **April 27 and 29**, and final manuscripts are due **May 3**.
 
 We look forward to your submission,
 
