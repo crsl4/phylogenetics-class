@@ -108,6 +108,7 @@ nav_order: 23
   - PhyloNet
 - More resources
     - [evolved](https://github.com/mjanuario/evolved): R package with tutorials to learn evolutionary biology (population genetics, fossils, molecular clocks, birth-death models). Read the [paper](https://jose.theoj.org/papers/10.21105/jose.00300)
+    - [Introducción a la estadística Bayesiana](https://roszenil.github.io/mytutorials/docs/statistics/Intro_bayesiana) by Rosana Zenil-Ferguson: workshop in Spanish with R code to learn Bayesian statistics (priors, likelihood, posterior distributions, MCMC)
   
 
 

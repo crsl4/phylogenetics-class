@@ -21,13 +21,15 @@ At the end of today's session, you will be able to
 >
 > Read the papers:
 > [MrBayes1](https://academic.oup.com/bioinformatics/article/17/8/754/235132) and [MrBayes2](https://academic.oup.com/bioinformatics/article/19/12/1572/257621)
+>
+> [Install MrBayes and Tracer](https://github.com/crsl4/phylogenetics-class/blob/master/exercises/install-mrbayes.md)
 
 
 # In-class discussion
 
-## Individual work (15 minutes)
+**Time:** 20 minutes
 
-**Instructions:** Based on the MrBayes papers you read, write down (somewhere) the following questions:
+**Instructions:** Based on the MrBayes papers you read, discuss these questions in your group.
 
 1. What limitations of existing phylogenetic methods motivated MrBayes?
   - What problems with maximum parsimony and early ML methods do the authors emphasize?
@@ -50,40 +52,20 @@ At the end of today's session, you will be able to
 
 6. If you were reviewing a paper that used MrBayes, what would you want the authors to report?
 
-## Whole class work (15 minutes)
-
-Let's discuss the questions together!
-
 {: .important }
 **Take-home message:** always read carefully the paper and the documentation of any phylogenetic method you use
 
 {: .note }
 Create your own [cheatsheet](https://github.com/crsl4/phylogenetics-class/blob/master/exercises/software-cheatsheet.md) with description, strengths, weaknesses, assumptions and user choices (and other things you find relevant).
 
-# Software
+# Computer lab
 
-1. Download MrBayes from [here](http://nbisweden.github.io/MrBayes/). 
+**Time:** 55 minutes
 
-In Mac, you can:
-```shell
-brew install mrbayes
-```
-
-And you can check installation with:
-```
-$ which mb
-/usr/local/bin/mb
-```
-
-People can also install with `conda`"
-```
-conda install -c bioconda mrbayes
-```
-
-2. We will use a new dataset (`algaemb.nex`) in the [data folder](https://github.com/crsl4/phylogenetics-class/tree/master/data) in the class repository.
+1. We will use a new dataset (`algaemb.nex`) in the [data folder](https://github.com/crsl4/phylogenetics-class/tree/master/data) in the class repository.
 
 
-3. Now, we want to create a mrbayes block. I do this in a separate text file called `mbblock.txt`. Note that we need to add `mcmc;sumt;` at the end so that the mb block is executed.
+2. Now, we want to create a mrbayes block. I do this in a separate text file called `mbblock.txt`. Note that we need to add `mcmc;sumt;` at the end so that the mb block is executed.
 `mcmc` is the command to run MCMC and `sumt` is the command to obtain a summary tree.
 
 ```
@@ -140,13 +122,13 @@ Summarizes the sampled trees and produces a consensus tree with posterior probab
 Ends the MrBayes command block.
 
 
-4. Now, I append the MrBayes block to the end of the nexus file with the data `algaemb.nex`:
+3. Now, I append the MrBayes block to the end of the nexus file with the data `algaemb.nex`:
 
 ```shell
 cat algaemb.nex mbblock.txt > algaemb-mb.nex
 ```
 
-5. Now, we run MrBayes:
+4. Now, we run MrBayes:
 
 ```shell
 mb algaemb-mb.nex
@@ -657,9 +639,7 @@ algaemb-mb.nex.ckp     algaemb-mb.nex.mcmc    algaemb-mb.nex.t       algaemb-mb.
 algaemb-mb.nex.ckp~    algaemb-mb.nex.p       algaemb-mb.nex.trprobs
 ```
 
-6. We now will use Tracer to assess if the chain converged and had good mixing.
-
-We download Tracer [here](https://github.com/beast-dev/tracer/releases/tag/v1.7.2).
+5. We now will use Tracer to assess if the chain converged and had good mixing.
 
 We need to `File -> Import Trace File` and select `algaemb-mb.nex.p`.
 
@@ -689,11 +669,9 @@ plot(tre)
 {: .important }
 After the computer lab, make sure to read the [MrBayes tutorial](https://github.com/gdw-workshop/2018_GDW_Workshop/blob/master/exercises/MrBayesTutorial.md) carefully to determine the appropriate MrBayes block for your data.
 
-{: .important }
-**Bonus points** for paying attention to the importants aspects that affect the performance of the chosen method.
 
 {: .important }
-**Double bonus points** for comparing how do results differ if we use an alignment from a different method. That is, `primatesAA-aligned-muscle.fasta` are the aligned sequences with MUSCLE. I can run MrBayes on this file and on `primatesAA-aligned.fasta` which was aligned with ClustalW and compare with the estimated trees.
+**Bonus points** for comparing how do results differ if we use an alignment from a different method. That is, `primatesAA-aligned-muscle.fasta` are the aligned sequences with MUSCLE. I can run MrBayes on this file and on `primatesAA-aligned.fasta` which was aligned with ClustalW and compare with the estimated trees.
 
 
 # Homework
