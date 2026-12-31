@@ -13,6 +13,7 @@ nav_exclude: true
 - 10 to 100 taxa (for the sake of computational running time). If you want to use more taxa, please come talk to me first
 - More than one locus/gene/marker. You will choose one gene for the analyses throughout the semester, and use all your genes at the end for the coalescent methods
 - Genes or loci should be orthologs and single copies
+- An outgroup: one or more species that are related to your organisms, but that are outside your group. For example, a seal is an outgroup for the bears. You will need it to root your trees. It must have the same genes as your other species
 
 **Instructions:**
 
@@ -23,6 +24,7 @@ nav_exclude: true
     - Your biological question
     - Your data: where they came from (link to the paper and to the data), the date you downloaded them, the number of taxa, and the genes
     - The gene you chose for the analyses throughout the semester, and why you chose it
+    - Your outgroup, and why you chose it
 4. Add one slide describing your dataset to share with the class in the [class google slides](https://docs.google.com/presentation/d/13z6hNqMjarj_jECzLgm6-qLcVpoRuaOAItoFgEopeZs/edit)
 5. Git add, git commit and git push
 6. Submit the link to your commit in canvas
@@ -31,14 +33,14 @@ nav_exclude: true
 
 These can be data from your research or from your lab.
 
-1. Check that your data have everything in the list above. If you have more taxa or genes than you need, you can choose a subset
+1. Check that your data have everything in the list above. If you have more taxa or genes than you need, you can choose a subset. If you don't have an outgroup, look for the same genes of a related species in GenBank
 2. Ask your advisor or lab if you can use the data for this class.
 
 ## Option 2: You need public data
 
 1. Choose organisms that you care about: your favorite animal, a plant you like, a virus you have heard of
 2. Find a published paper on their evolution. Search for your organisms and the word "phylogeny" in [Google Scholar](https://scholar.google.com/), for example: `bears phylogeny`
-3. Find the data in the paper. Look at the "Data availability" section, the supplementary material, or a table with "accession numbers"
+3. Find the data in the paper. Look at the "Data availability" section, the supplementary material, or a table with "accession numbers". Check which species the authors used as outgroup, and download it too
 4. Download the data. They will usually be in one of these places:
     - **A genetic database (GenBank):** the paper gives a list of accession numbers (codes like `EF196661`). You can use them to download the sequences
     - **A data repository (Dryad, Zenodo or Figshare):** the paper gives a link to the files. You might need a free account to download them

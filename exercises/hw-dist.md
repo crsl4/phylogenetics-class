@@ -20,7 +20,6 @@ Use the gene you chose for the semester, and the alignment you selected in the A
     - Anything that looks strange, like a very long branch or a species in an unexpected place. If so, go back to your alignment: is it the cause?
 4. Write in your reproducible script (`notebook-log.md`):
     - The commands you used
-    - A short description of the two algorithms, their assumptions and limitations (see the [software cheatsheet](https://github.com/crsl4/phylogenetics-class/blob/master/exercises/software-cheatsheet.md))
     - Your notes from the comparison of the two trees
 5. Update your manuscript (`manuscript.md`) with the [two parts below](#update-your-manuscript). Save your figures in your `figures` folder
 6. Git add, git commit and git push. Open `manuscript.md` on GitHub, and check that you can see your figures
@@ -32,7 +31,11 @@ Use the gene you chose for the semester, and the alignment you selected in the A
 
 Write in full sentences, as in a real paper:
 
-- **Methods: Distance and parsimony (1-2 paragraphs).** Explain how the two algorithms work in your own words, and why you chose the distance (model) and the method. Include the versions of R and the packages, and cite them. It is not enough to say "default parameters"
+- **Methods: Distance and parsimony (1-2 paragraphs).** Describe the two methods you used, with the versions of R and the packages, and cite them. It is not enough to say "default parameters". Answer these questions in your own words:
+    - **Distance:** which model did you use to compute the distances, and why?
+    - **Distance tree:** how does the algorithm build the tree? Does it assume a molecular clock?
+    - **Parsimony tree:** what does it minimize, and how does it search for the best tree?
+    - **Errors:** when can these methods give the wrong tree?
 - **Results: Distance and parsimony trees (1 paragraph, and 2 figures: one for each tree).** Report the parsimony score, and describe where the two trees agree and disagree. A simple plot of each tree is enough, as in the computer lab
 
 Your manuscript will be reviewed by another student in the next round of peer review!

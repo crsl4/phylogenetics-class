@@ -35,6 +35,7 @@ Total time: 75 minutes
     - **Summary:** what is the biological question, and what data will they use to answer it? (2-3 sentences)
     - **Strengths:** one thing that is done well
     - **Reproducibility:** could you find the same data with only these notes? If not, what is missing?
+    - **Outgroup:** did the author include one? Does it make sense?
     - **Justification:** ask the author to justify one choice, for example about the species or genes selected
     - **Suggestion:** one change that would improve the work for publication
 4. **Respond as an author (15 minutes):** read the review you received, and reply in the issue to every comment. Thank the reviewer, and for each comment, explain what you will change or defend your choice. Your response is due at the end of class

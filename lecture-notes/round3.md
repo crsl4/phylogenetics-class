@@ -33,7 +33,7 @@ Total time: 75 minutes
     - **Summary:** what did the author do, and what do the two trees show? (2-3 sentences)
     - **Strengths:** one thing that is done well
     - **Reproducibility (script):** could you get the same two trees with only this script and the data? What is missing?
-    - **Methods (manuscript):** are the two algorithms explained correctly? Are the distance (model), versions and assumptions included? Do they match the script?
+    - **Methods (manuscript):** did the author answer the four questions of the [Distance and Parsimony HW](https://github.com/crsl4/phylogenetics-class/blob/master/exercises/hw-dist.md#update-your-manuscript)? Are the answers correct, and do they match the script?
     - **Results (manuscript):** do you see in the figures what the text says about the two trees? Does anything look strange, like a very long branch? Could the alignment be the cause?
     - **Justification:** ask the author to justify one choice, for example the distance (model) or the method
     - **Suggestion:** one change that would improve the manuscript for publication

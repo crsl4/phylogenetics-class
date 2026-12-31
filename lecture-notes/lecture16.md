@@ -106,6 +106,8 @@ nav_order: 23
   - SNAPP
   - [SNAPPnet](http://charles-elie.rabier.pagesperso-orange.fr/doc/SnapNetFiles/tutoSnappNet.pdf)
   - PhyloNet
+- More resources
+    - [evolved](https://github.com/mjanuario/evolved): R package with tutorials to learn evolutionary biology (population genetics, fossils, molecular clocks, birth-death models). Read the [paper](https://jose.theoj.org/papers/10.21105/jose.00300)
   
 
 

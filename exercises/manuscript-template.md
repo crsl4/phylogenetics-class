@@ -18,7 +18,7 @@ _Describe your dataset, where it comes from, and the gene you chose and why._
 
 ### Alignment
 
-_Describe the two methods you used, with their versions, parameters and assumptions. Cite their papers._
+_Describe the two methods you used, with their versions, and cite their papers. For each method: how does it build the alignment? Does it use a guide tree? Which costs of gaps and substitutions did you use? What can go wrong with it?_
 
 ## Results
 

@@ -33,7 +33,7 @@ Total time: 75 minutes
     - **Summary:** what did the author do, and which alignment did they choose? (2-3 sentences)
     - **Strengths:** one thing that is done well
     - **Reproducibility (script):** could you run the two alignments again with only this script? What is missing?
-    - **Methods (manuscript):** are the versions, parameters and assumptions explained? Do they match the script?
+    - **Methods (manuscript):** did the author answer the four questions of the [Alignment HW](https://github.com/crsl4/phylogenetics-class/blob/master/exercises/hw-alignment.md#start-your-manuscript) for each method? Are the answers correct, and do they match the script?
     - **Results (manuscript):** do the text and the figure or table support the alignment they chose?
     - **Justification:** ask the author to justify one choice, for example the method or a parameter
     - **Suggestion:** one change that would improve the manuscript for publication

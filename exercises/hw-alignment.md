@@ -28,7 +28,6 @@ conda install -c bioconda mafft
     - Which method tends to introduce: More gaps? Longer indels? Better conservation?
 5. Write in your reproducible script (`notebook-log.md`):
     - The commands you used
-    - A short description of the two algorithms, their assumptions and limitations (see the [software cheatsheet](https://github.com/crsl4/phylogenetics-class/blob/master/exercises/software-cheatsheet.md))
     - Your notes from the comparison of the two alignments
 6. Start your manuscript:
     - Download the [manuscript template](https://github.com/crsl4/phylogenetics-class/blob/master/exercises/manuscript-template.md) (click "Download raw file"), save it in your repo, and name it `manuscript.md`
@@ -44,7 +43,11 @@ conda install -c bioconda mafft
 _The Fake Journal of Real Trees_ requires every manuscript to report the quality of its alignment. Write in full sentences, as in a real paper:
 
 - **Methods: Data (1 paragraph).** Describe your dataset, where it comes from, and the gene you chose and why. You already have this information in your notebook
-- **Methods: Alignment (1 paragraph).** Describe the two methods you used, with their versions, parameters and assumptions, and cite their papers. It is not enough to say "default parameters"
+- **Methods: Alignment (1-2 paragraphs).** Describe the two methods you used, with their versions, and cite their papers. It is not enough to say "default parameters". For each method, answer these questions:
+    - **Algorithm:** how does it build the alignment? For example, progressive or iterative refinement
+    - **Guide tree:** does it use one, and why does it matter?
+    - **Costs:** which costs of gaps and substitutions did you use?
+    - **Errors:** what can go wrong with this method?
 - **Results: Alignment quality (1 paragraph, and 1 figure or table).** Compare your two alignments: their length, their gaps, and the regions where they disagree. Then say which alignment you will use for the rest of your project, and justify why
 
 The figure can be a screenshot of a region where the two alignments disagree. The template has an example of a figure and a table: you only need one of them, so delete the other one.
