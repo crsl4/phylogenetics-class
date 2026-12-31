@@ -56,11 +56,11 @@ By the end of the course, you will be able to
 | 02/15 | HW due: [Alignment HW](https://github.com/crsl4/phylogenetics-class/blob/master/exercises/hw-alignment.md) | | | | |
 | 02/16 | Peer Review 2: Alignment | | | [round2](https://crsl4.github.io/phylogenetics-class/lecture-notes/round2.html) | [Peer Review 2 HW](https://crsl4.github.io/phylogenetics-class/lecture-notes/round2.html#homework-revise-your-work) (due 02/23) |
 | 02/16 | HW due: [Peer Review 1 HW](https://crsl4.github.io/phylogenetics-class/lecture-notes/round1.html#homework-revise-your-work) | | | | |
-| 02/18 | Distance and parsimony methods (Part 1)  | Optional readings: HB Ch 5-6, Baum Ch 7-8 | You will be able to explain both algorithms to reconstruct trees: 1) based on distances and 2) based on parsimony | [lecture8](https://crsl4.github.io/phylogenetics-class/lecture-notes/lecture8.html) | | 
+| 02/18 | Distance and parsimony methods (theory)  | Optional readings: HB Ch 5-6, Baum Ch 7-8 | You will be able to explain both algorithms to reconstruct trees: 1) based on distances and 2) based on parsimony | [lecture8](https://crsl4.github.io/phylogenetics-class/lecture-notes/lecture8.html) | | 
 | 02/18 | HW due: [Learn@Home: Orthology and Filtering](https://github.com/crsl4/phylogenetics-class/tree/master/lecture-notes/lecture6-learn-home.md) | | | | |
-| 02/23 | Distance and parsimony methods (Part 2) |  |  | [lecture8-2](https://crsl4.github.io/phylogenetics-class/lecture-notes/lecture8-2.html) | | 
+| 02/23 | Distance and parsimony methods (computer lab) | [Install R](https://cloud.r-project.org/) | | [lecture8-2](https://crsl4.github.io/phylogenetics-class/lecture-notes/lecture8-2.html) |  [Distance and Parsimony HW](https://github.com/crsl4/phylogenetics-class/blob/master/exercises/hw-dist.md) (due 03/04) |
 | 02/23 | HW due: [Peer Review 2 HW](https://crsl4.github.io/phylogenetics-class/lecture-notes/round2.html#homework-revise-your-work) | | | | |
-| 02/25 | Distance and parsimony methods (computer lab) | [Install R](https://cloud.r-project.org/) | | [lecture8-3](https://crsl4.github.io/phylogenetics-class/lecture-notes/lecture8-3.html) |  [Distance and Parsimony HW](https://github.com/crsl4/phylogenetics-class/blob/master/exercises/hw-dist.md) (due 03/04) |
+| 02/25 | TBD | | | | |
 | 03/02 | Models of evolution  | HAL 1.1 and canvas quiz | You will be able to explain the main characteristics and assumptions of the substitution models | [lecture9](https://crsl4.github.io/phylogenetics-class/lecture-notes/lecture9.html) | |
 | 03/04 | Maximum likelihood  | HAL 1.2 and canvas quiz | You will be able to explain the main steps in maximum likelihood inference and the strength/weaknesses of the approach | [lecture10](https://crsl4.github.io/phylogenetics-class/lecture-notes/lecture10.html) | |
 | 03/04 | HW due: [Distance and Parsimony HW](https://github.com/crsl4/phylogenetics-class/blob/master/exercises/hw-dist.md) | | | | |

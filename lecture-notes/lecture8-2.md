@@ -1,89 +1,147 @@
 ---
 layout: default
-title: Distance and Parsimony II
+title: Distance and Parsimony (computer lab)
 nav_order: 9
 ---
 
-# Distance and Parsimony methods (Part 2)
+# Distance and Parsimony methods (computer lab)
 
-# Parsimony-based methods
+# Software R package _ape_: Distance-based methods
 
-- Character-based data: 4 nucleotides ACGT or 20 aminoacids => matrix of aligned characters
-- It does not rely on models of evolution
-- One seeks the tree that minimizes the amount of evolutionary change required to explain the data
-- Justification: 
-  - Ockham's razor: when two hypothesis provide equally valid explanations for a phenomenon, the simpler one should always be preferred
-  - More character-state changes imply a more complex hypothesis because homoplasy (sharing identical character states that cannot be explained by inheritance from a common ancestor) is an _ad hoc_ hypothesis
-- Parsimony represents a useful fall back method when model-based methods cannot be used due to computational limitations
+- _ape_ is one of the most widely used phylogenetic software
+- It is an R package and it has a huge variety of functions
+- In particular, today we will use it for distance-based tree estimation methods
+- [Full documentation](http://ape-package.ird.fr/)
+- We will follow this [great tutorial](https://adegenet.r-forge.r-project.org/files/MSc-intro-phylo.1.1.pdf)
 
+## In-class group dynamic
 
-## Assumptions
-- Parsimony methods are most effective when rate of evolution is slow, but this is not a necessary assumption
-- Parsimony methods can perform well under high rates of evolution as long as there are no pathological inequalities (long-branch attraction: Felsenstein zone)
-- The only real assumption of parsimony is independence among characters
+**Time:** 20 minutes
 
+**Instructions:** 
+1. Follow the R commands to obtain a ME tree from the sample data (or your own data!). The commands are listed in the [PDF tutorial](https://adegenet.r-forge.r-project.org/files/MSc-intro-phylo.1.1.pdf) that we are using as guideline, in our reproducible script [notebook-log.md](https://github.com/crsl4/phylogenetics-class/blob/master/exercises/notebook-log.md) and on the following slides.
+2. After the allotted time, we will compare our work all together.
 
-## Methodology
+## Solution
 
-1. Determine the amount of character change required to explain the data by a given tree
-2. Search over all possible tree topologies
-
-
-We need to be able to calculate the length (parsimony score) of a proposed tree which is defined as the amount of character change implied by a most parsimonious reconstruction of internal nodes. Just as in MSA, we need to have costs for substitutions (equal costs or unequal costs).
-
-**Example:** Evaluate the length of the `((W,Y),(X,Z));` tree given the site:
-```
-W:G
-X:C
-Y:A
-Z:C
+1) Installing necessary packages:
+```r
+install.packages("adegenet", dep=TRUE)
+install.packages("phangorn", dep=TRUE)
 ```
 
-- Note that this is only one site! We need to repeat this process for every site and add up the lengths
-- More on Newick (parenthetical) format [here](https://en.wikipedia.org/wiki/Newick_format) and [Instagram photo](https://www.instagram.com/p/DChwR5evREo/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==) of the restaurant where the Newick format was invented
-
-{: .warning-title}
-> youtube
-> 
-> Watch the full algorithm in this [YouTube video](https://youtu.be/lJaFPek3eAc)
-
-Just as in MSA, we cannot do this by hand and there are dynamic programming algorithms that help us (what was dynamic programming?): 
-- Fitch algorithm (HB Box 8.2) for equal costs
-- Sankoff algorithm (HB Box 8.1) for unequal costs
-
-
-### Fitch algorithm
-1) Root the tree in a random place (parsimony score is not affected by the root)
-
-2) Calculate the state-set $X_i$ for each internal node $i$ corresponding the set of states that can be assigned to each node so that the minimum possible length of the subtree can be achieved. Let $L(i)$ and $R(i)$ be the left and right child descendant nodes of $i$ respectively.
-
-2.1) Form the intersection of the two child state sets: $X_{L(i)} \cap X_{R(i)}$
-
-2.2) If the intersection is non-empty, set $X_i$ equal to this intersection and the accumulated length for this node as the sum of the accumulated lengths for the two child nodes: $s_i=s_{L(i)}+s_{R(i)}$
-
-2.3) If the intersection is empty, let $X_i$ be equal to the union of the two child sets: $X_{L(i)} \cup X_{R(i)}$ and set the accumulated length for this node as the sum of the accumulated lengths for the two child nodes _plus one_: $s_i=s_{L(i)}+s_{R(i)}+1$
-  
-  
-**Example:** Evaluate the length of the `((W,Y),(X,Z));` tree given the site:
+2) Loading the packages
+```r
+library(ape)
+library(adegenet)
+library(phangorn)
 ```
-W:G
-X:C
-Y:A
-Z:C
+
+3) Loading the sample data
+```r
+dna <- fasta2DNAbin(file="http://adegenet.r-forge.r-project.org/files/usflu.fasta")
 ```
-using the Fitch algorithm.
+
+4) Computing the genetic distances. They choose a Tamura
+and Nei 1993 model which allows for different rates of transitions and transversions, heterogeneous base frequencies, and between-site variation of the substitution rate (more on Models of Evolution).
+```r
+D <- dist.dna(dna, model="TN93")
+```
+
+5) Get the NJ tree
+```r
+tre <- nj(D)
+```
+
+6) Before plotting, we can use the [`ladderize` function](https://rdrr.io/cran/ape/man/ladderize.html) which reorganizes the internal structure of the tree to get the ladderized effect when plotted
+```r
+tre <- ladderize(tre)
+```
 
 
-{: .warning-title}
-> youtube
-> 
-> Watch the full algorithm in this [YouTube video](https://youtu.be/bZdEkYyq2hQ).
+7) We can plot the tree
+```r
+plot(tre, cex=.6)
+title("A simple NJ tree")
+```
 
-{: .highlight }
-- **Homework:** Redo the algorithm with different root positions to verify that you get the same length
+<div style="text-align:center"><img src="../assets/pics/nj-tree.png" width="350"/></div>
 
-{: .highlight }
-**Phylogenetic inference: Maximum Parsimony (MP) tree:** Step 1) Evaluate the parsimony score of a given tree (length) with Fitch algorithm. Step 2) Search the space of trees until you find the optimum.
 
-{: .warning }
-** Some downsides:** Parsimony methods have been shown to produce inconsistent trees. Read more in [Felsenstein 1978](https://academic.oup.com/sysbio/article/27/4/401/1734959?login=true)
+{: .new-title }
+> Stop and check
+>
+> How do we interpret the tree?
+
+## Summary of Software R package _ape_
+
+Main distance functions:
+- `nj` (`ape` package): the classical Neighbor-Joining algorithm.
+- [`bionj`](https://www.rdocumentation.org/packages/ape/versions/5.4-1/topics/BIONJ) (`ape`): an improved version of Neighbor-Joining: [Gascuel 1997](https://pubmed.ncbi.nlm.nih.gov/9254330/). It uses information on variances of evolutionary distances
+- [`fastme.bal` and `fastme.ols`](https://www.rdocumentation.org/packages/ape/versions/5.4-1/topics/FastME) (`ape`): minimum evolution algorithms: [Desper and Gascuel, 2002](https://pubmed.ncbi.nlm.nih.gov/12487758/)
+- `hclust` (`stats`): classical hierarchical clustering algorithms including single
+linkage, complete linkage, UPGMA, and others.
+
+
+# Software: R package _phangorn_: Parsimony-based methods
+
+- _phangorn_ is another widely used phylogenetic software
+- It is an R package and it has a huge variety of functions
+- In particular, today we will use it for parsimony-based tree estimation methods
+- [Full documentation](https://cran.r-project.org/web/packages/phangorn/vignettes/Trees.pdf)
+- We will follow this [great tutorial](https://adegenet.r-forge.r-project.org/files/MSc-intro-phylo.1.1.pdf)
+
+## In-class group dynamic
+
+**Time:** 20 minutes
+
+**Instructions:** 
+1. Follow the R commands to obtain a MP tree from the sample data (or your own data!). The commands are listed in the [PDF tutorial]((https://adegenet.r-forge.r-project.org/files/MSc-intro-phylo.1.1.pdf)) that we are using as guideline or in our reproducible script [notebook-log.md](https://github.com/crsl4/phylogenetics-class/blob/master/exercises/notebook-log.md) or on the following slides.
+2. After the allotted time, we will compare our work all together.
+
+## Solution
+
+1) Installing necessary packages (if you have not installed them for the distance section above)
+```r
+install.packages("adegenet", dep=TRUE)
+install.packages("phangorn", dep=TRUE)
+```
+
+2) Loading
+```r
+library(ape)
+library(adegenet)
+library(phangorn)
+```
+
+3) Loading the sample data and convert to phangorn object:
+```r
+dna <- fasta2DNAbin(file="http://adegenet.r-forge.r-project.org/files/usflu.fasta")
+dna2 <- as.phyDat(dna)
+```
+
+4) We need a starting tree for the search on tree space and compute the parsimony score of this tree (422)
+```r
+tre.ini <- nj(dist.dna(dna,model="raw"))
+parsimony(tre.ini, dna2)
+```
+
+5) Search for the tree with maximum parsimony:
+```r
+> tre.pars <- optim.parsimony(tre.ini, dna2)
+Final p-score 420 after  2 nni operations
+```
+
+6) Plot tree:
+```r
+plot(tre.pars, cex=0.6)
+```
+
+# Further learning:
+Continue the parsimony steps in the [PDF tutorial](https://adegenet.r-forge.r-project.org/files/MSc-intro-phylo.1.1.pdf) on the same sample data.
+
+
+# Homework
+
+See the details of the Distance and Parsimony HW in [here](https://github.com/crsl4/phylogenetics-class/blob/master/exercises/hw-dist.md). 
+
