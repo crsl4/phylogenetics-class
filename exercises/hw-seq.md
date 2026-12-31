@@ -11,7 +11,7 @@ nav_exclude: true
 
 - Nucleotide or amino acid sequences. Morphological characters are not ok for this class
 - 10 to 100 taxa (for the sake of computational running time). If you want to use more taxa, please come talk to me first
-- More than one locus/gene/marker
+- More than one locus/gene/marker. You will choose one gene for the analyses throughout the semester, and use all your genes at the end for the coalescent methods
 - Genes or loci should be orthologs and single copies
 
 **Instructions:**
@@ -22,6 +22,7 @@ nav_exclude: true
     - Your organisms, and why you care about them
     - Your biological question
     - Your data: where they came from (link to the paper and to the data), the date you downloaded them, the number of taxa, and the genes
+    - The gene you chose for the analyses throughout the semester, and why you chose it
 4. Add one slide describing your dataset to share with the class in the [class google slides](https://docs.google.com/presentation/d/13z6hNqMjarj_jECzLgm6-qLcVpoRuaOAItoFgEopeZs/edit)
 5. Git add, git commit and git push
 6. Submit the link to your commit in canvas
