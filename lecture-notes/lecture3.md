@@ -201,9 +201,9 @@ git pull --ff-only  ## pull commits avoiding merge issues
 > The first time that you try to `git push`, `git` might need to authenticate your GitHub account. You need to use a "Personal Access Token", not a password.
 
 {: .important-title }
-> Ask ChatGPT
+> Ask AI
 >
-> This is a ChatGPT-friendly class! Ask ChatGPT "how do I set up a personal access token to git push?"
+> This is an AI-friendly class! Ask any AI tool "how do I set up a personal access token to git push?"
 
 ### 4.4 Forking other people's repository
 
@@ -339,7 +339,7 @@ Local after: A--B--D--(merge commit)
 > You can watch all these concepts again in the [YouTube video](https://www.youtube.com/watch?v=7KCqpL0cde8).
 
 {: .important-title }
-> Ask ChatGPT
+> Ask AI
 >
 > If it is the first time git pushing from your computer, you will be asked to write your GitHub username and "password", but it should not be your password, but a "Personal Access Token". Check out [these instructions](https://chatgpt.com/share/69791f14-32ac-800b-b5f2-2f223a4d4a53) from ChatGPT to create a token.
 

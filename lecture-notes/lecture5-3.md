@@ -31,9 +31,8 @@ At the end of today's session, you will be able to
 >  - Created your project github repo
 >  - Added the link to the `class-repos.md` via pull request
 >  - Added me as collaborator on your github repo
->  - Data chosen and added 1 slide about it to the shared google slides (link in canvas. Don't wait on your data: you can use public data because you will be creating scripts to use later on the "real" data
+>  - Data chosen and added 1 slide about it to the shared google slides (link in canvas). Don't wait on your data!
 >  - Added a description about your data in your `notebook-log.md` (or similar reproducible script) in your github repo and pushed
->  - QC on your data if needed: not perfect/complete, but at least a plan pushed to your github repo
 > - Next item: Alignment work pushed to your github repo
 >
 > **Expectations as we move forward** to heavy HW on your data
@@ -61,7 +60,7 @@ _Figure 9.9 in Warnow (2018) Computational phylogenetics_
 
 Total time: 20 minutes
 
-Google slides [here](https://docs.google.com/presentation/d/1wVkJUBkKM7EnA-RyDk77kfTJPC2DOvm2pzdYSfTP7P0/edit?usp=sharing)
+Google slides [here](https://docs.google.com/presentation/d/1yi61ZKNfCQ-XLEEwbrCJ-tdmXUhqWy59PrX54W8ro14/edit)
 
 **Instructions:** This is a fictional manuscript excerpt:
 
