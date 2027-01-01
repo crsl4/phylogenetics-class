@@ -66,7 +66,7 @@ R will give you a warning about the branch lengths, because ASTRAL does not esti
 6. Write down an accompanying paragraph for a Methods section in the paper describing your ASTRAL analysis.
 
 {: .note }
-There is a newer version, [ASTRAL-IV](https://github.com/chaoszhang/ASTER/blob/master/tutorial/astral4.md), that the authors now recommend. We use ASTRAL-III in class because its branch lengths are in coalescent units.
+There is a newer version, [ASTRAL-IV](https://github.com/chaoszhang/ASTER/blob/master/tutorial/astral4.md), that the authors now recommend. We use ASTRAL-III in class because its tutorial explains the results in more detail. By default, the branch lengths are in coalescent units in ASTRAL-III, and in substitutions per site in ASTRAL-IV. To get coalescent units in ASTRAL-IV, add the option `--length CULength`.
 
 ## Homework
 
