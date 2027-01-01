@@ -9,7 +9,7 @@ nav_exclude: true
 
 **Instructions:**
 
-Work only with the gene that you chose for the analyses throughout the semester. You will use your other genes at the end, for the coalescent methods.
+Use the gene you chose for the semester.
 
 1. Align your data with ClustalW (everyone). See the [ClustalW class notes](https://crsl4.github.io/phylogenetics-class/lecture-notes/lecture5-3.html) for the commands
 2. Choose a second method, and read its paper and its documentation:
@@ -30,9 +30,9 @@ conda install -c bioconda mafft
     - The commands you used
     - Your notes from the comparison of the two alignments
 6. Start your manuscript:
-    - Download the [manuscript template](https://github.com/crsl4/phylogenetics-class/blob/master/exercises/manuscript-template.md) (click "Download raw file"), save it in your repo, and name it `manuscript.md`
+    - Download the [manuscript template](https://github.com/crsl4/phylogenetics-class/blob/master/exercises/manuscript-template.md) (click "Download raw file"), save it in the main folder of your repo, and name it `manuscript.md`
     - Fill in the [three parts for this homework](#start-your-manuscript). Leave the other parts for later
-    - Save your figure in a folder called `figures` in your repo, and write its name in the figure line of the template
+    - Save your figure in a folder called `figures`, also in the main folder of your repo, and write its name in the figure line of the template
 7. Git add, git commit and git push. Open `manuscript.md` on GitHub, and check that you can see your figure
 8. Submit the link to your commit in canvas. This commit should have your reproducible script, your manuscript and your figure
 

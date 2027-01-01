@@ -11,9 +11,9 @@ nav_exclude: true
 
 - Nucleotide or amino acid sequences. Morphological characters are not ok for this class
 - 10 to 100 taxa (for the sake of computational running time). If you want to use more taxa, please come talk to me first
-- More than one locus/gene/marker. You will choose one gene for the analyses throughout the semester, and use all your genes at the end for the coalescent methods
-- Genes or loci should be orthologs and single copies
-- An outgroup: one or more species that are related to your organisms, but that are outside your group. For example, a seal is an outgroup for the bears. You will need it to root your trees. It must have the same genes as your other species
+- One locus/gene/marker. You will use the same one for all the analyses throughout the semester
+- The sequences should be orthologs and single copies
+- An outgroup: one or more species that are related to your organisms, but that are outside your group. For example, a seal is an outgroup for the bears. You will need it to root your trees. It must have the same gene as your other species
 
 **Instructions:**
 
@@ -22,8 +22,8 @@ nav_exclude: true
 3. Add a short description of your dataset to your notebook (`notebook-log.md`). Include:
     - Your organisms, and why you care about them
     - Your biological question
-    - Your data: where they came from (link to the paper and to the data), the date you downloaded them, the number of taxa, and the genes
-    - The gene you chose for the analyses throughout the semester, and why you chose it
+    - Your data: where they came from (link to the paper and to the data), the date you downloaded them, and the number of taxa
+    - The gene you chose, and why you chose it
     - Your outgroup, and why you chose it
 4. Add one slide describing your dataset to share with the class in the [class google slides](https://docs.google.com/presentation/d/13z6hNqMjarj_jECzLgm6-qLcVpoRuaOAItoFgEopeZs/edit)
 5. Git add, git commit and git push
@@ -33,7 +33,7 @@ nav_exclude: true
 
 These can be data from your research or from your lab.
 
-1. Check that your data have everything in the list above. If you have more taxa or genes than you need, you can choose a subset. If you don't have an outgroup, look for the same genes of a related species in GenBank
+1. Check that your data have everything in the list above. If you have more than one gene, choose one. If you have more taxa than you need, you can choose a subset. If you don't have an outgroup, look for the same gene of a related species in GenBank
 2. Ask your advisor or lab if you can use the data for this class.
 
 ## Option 2: You need public data
@@ -58,10 +58,8 @@ If you use AI to look for papers or data, open every link and check that it is r
 AF303110,AF303111,EF196661,AF303109,EF196664,EF196662,EF196665,EF196663,AJ428576,AJ428578,X63726
 ```
 5. You should see 11 items. Click "Send to", choose "Coding Sequences" and the format "FASTA Nucleotide", and click "Create File"
-6. Open the file in your text editor. It has the genes of all the species together, so you still need to make one file per gene
+6. Open the file in your text editor. It has the genes of all the species together, so you still need to choose one gene, and make a file with the sequences of this gene for all the species
 7. The question: _Which species is the closest relative of the polar bear?_
-
-**Be careful:** mitochondrial genes are inherited together, so they behave like a single gene. This is a good example to practice how to download data, but for your project, look for a paper that also has nuclear genes.
 
 ## More ideas
 
